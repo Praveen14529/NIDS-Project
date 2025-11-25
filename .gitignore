@@ -1,0 +1,10 @@
+venv/
+data/raw/
+data/processed/
+*.pyc
+__pycache__/
+*.log
+logs/
+server/server.log
+server/alert_engine.log
+.env

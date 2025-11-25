@@ -1,0 +1,5 @@
+Loading model from: /home/kali/Desktop/NIDS/ml/model_rf.joblib
+ * Serving Flask app 'serve_model'
+ * Debug mode: off
+Address already in use
+Port 5001 is in use by another program. Either identify and stop that program, or start the server with a different port.
