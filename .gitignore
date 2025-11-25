@@ -1,10 +1,44 @@
-venv/
+# ==== NIDS PROJECT GITIGNORE ====
+
+# Logs & alerts
+alerts/
+*.log
+*.txt
+*.alert
+
+# Data captures
+*.pcap
+*.pcapng
+*.dump
+
+# ML generated files
+model_outputs/
+results/
+*.csv
+*.npy
+*.pkl
+*.sav
+
+# Raw dataset downloads
 data/raw/
 data/processed/
-*.pyc
+dataset/
+datasets/
+CIC-IDS2017/
+
+# Temporary files
+*.tmp
+*.cache
 __pycache__/
-*.log
-logs/
-server/server.log
-server/alert_engine.log
+*.pyc
+
+# Environment & OS files
 .env
+.env.*
+*.sqlite3
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+ENV/
