@@ -53,3 +53,24 @@ ML training, a model server, and a Streamlit dashboard.
 
 ## Warning
 Running packet capture and iptables commands can affect your system. Use an isolated VM for testing.
+
+⚠️ Disclaimer
+
+This project is for educational, learning, and research purposes only.
+Do NOT run it on networks you do not own or have permission to monitor.
+
+Unauthorized packet sniffing is illegal.
+
+
+🤝 Contributing
+
+Pull requests and feature suggestions are welcome!
+
+⭐ Support
+
+If this project helped you, please give it a star ⭐ on GitHub — it motivates development!
+
+👤 Author
+
+Praveen Kumar
+Cybersecurity & Network Security Enthusiast
